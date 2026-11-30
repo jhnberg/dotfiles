@@ -1,4 +1,4 @@
-FROM gentoo/stage3:systemd as base
+FROM gentoo/stage3:systemd AS base
 
 # Update packages and install essentials
 RUN emerge -q --sync
@@ -48,4 +48,4 @@ RUN mkdir -p Projects
 COPY --chown=$USERNAME:$USERNAME . Projects/dotfiles
 RUN cd Projects/dotfiles && git submodule update --init
 RUN cd Projects/dotfiles && make -j$(nproc) install PROFILE=minimal
-CMD zsh
+CMD ["zsh"]
