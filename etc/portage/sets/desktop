@@ -42,6 +42,7 @@ gui-apps/wlogout
 gui-apps/wl-clipboard
 gui-libs/hyprcursor
 gui-libs/xdg-desktop-portal-hyprland
+gui-terms/alacritty
 gui-wm/gamescope
 gui-wm/hyprland
 mail-client/thunderbird
@@ -63,6 +64,5 @@ www-client/firefox
 www-client/google-chrome
 xfce-base/thunar
 x11-apps/mesa-progs
-x11-terms/alacritty
 x11-themes/catppuccin-cursors
 x11-themes/catppuccin-gtk
