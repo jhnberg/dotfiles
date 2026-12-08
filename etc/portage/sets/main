@@ -61,6 +61,8 @@ sys-fs/dosfstools
 sys-fs/e2fsprogs
 sys-fs/lvm2
 sys-fs/xfsprogs
+sys-kernel/scx
+sys-kernel/scx-loader
 sys-process/btop
 sys-process/htop
 x11-misc/xdg-user-dirs

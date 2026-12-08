@@ -5,7 +5,7 @@
 # |____/ |_| |____/ |_| |_____|_|  |_|____/
 
 SYSTEMD_ENABLE     := greetd.service
-SYSTEMD_ENABLE_NOW := docker.service
+SYSTEMD_ENABLE_NOW := docker.service scx_loader.service
 SYSTEMD_TMPFILES   := /etc/tmpfiles.d/transparent_hugepage.conf
 
 .PHONY: install
