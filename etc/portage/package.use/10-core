@@ -18,6 +18,7 @@ dev-libs/xmlsec               nss
 dev-libs/libdbusmenu          gtk3
 dev-libs/libgudev             introspection
 dev-python/pillow             webp tiff
+dev-util/bpftool              llvm
 dev-qt/qtbase                 libproxy
 dev-qt/qt5proxy               libproxy
 dev-qt/qtmultimedia           qml
