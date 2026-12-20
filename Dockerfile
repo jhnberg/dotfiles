@@ -13,7 +13,8 @@ RUN emerge -v --sync $(portageq get_repos / | xargs -n1 | grep -vxF gentoo | xar
 COPY ./etc/portage/package.accept_keywords/ /etc/portage/package.accept_keywords/
 COPY ./etc/portage/make.conf /etc/portage/
 RUN MAKEOPTS="-j$(nproc)"                                               \
-    emerge -qv --ignore-default-opts app-admin/sudo                     \
+    USE="system-names"                                                  \
+    emerge -qv --ignore-default-opts app-admin/sudo-rs                  \
                                      app-editors/neovim                 \
                                      app-shells/zsh                     \
                                      app-shells/gentoo-zsh-completions  \

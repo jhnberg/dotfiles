@@ -13,7 +13,7 @@
 # includes the dependencies for a minimal environment. Mainly focusing on the
 # cmdline.
 
-app-admin/sudo
+app-admin/sudo-rs
 app-admin/sysstat
 app-arch/zstd
 app-containers/docker
