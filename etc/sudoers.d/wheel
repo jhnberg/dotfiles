@@ -1,0 +1,11 @@
+#           _               _
+# __      _| |__   ___  ___| |
+# \ \ /\ / / '_ \ / _ \/ _ \ |
+#  \ V  V /| | | |  __/  __/ |
+#   \_/\_/ |_| |_|\___|\___|_|
+#
+# Allow any members of the wheel group to execute the sudo command. This file
+# is intended as a drop-in configuration to make it easier to configure sude
+# access without having to configure /etc/sudoers directly.
+
+%wheel ALL=(ALL:ALL) ALL
