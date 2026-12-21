@@ -6,9 +6,9 @@
       "version": "'main'"
     },
     "gentoo-syntax": {
-      "rev": "1b3a81ec62e5c843245dc431be0fe072add7eca8",
+      "rev": "218a89826bf6cd09e95360ff9c621fbbe61552b8",
       "src": "https://github.com/gentoo/gentoo-syntax",
-      "version": "'v16'"
+      "version": "'v17'"
     },
     "gitsigns.nvim": {
       "rev": "a462f416e2ce4744531c6256252dee99a7d34a83",
@@ -31,9 +31,9 @@
       "version": "'v0.1.4'"
     },
     "smear-cursor.nvim": {
-      "rev": "c85bdbb25db096fbcf616bc4e1357bd61fe2c199",
+      "rev": "af2e5325760abbdc121ac5a963c8d8ceaa28552a",
       "src": "https://github.com/sphamba/smear-cursor.nvim",
-      "version": "'v0.6.0'"
+      "version": "'v0.6.2'"
     },
     "telescope.nvim": {
       "rev": "5255aa27c422de944791318024167ad5d40aad20",

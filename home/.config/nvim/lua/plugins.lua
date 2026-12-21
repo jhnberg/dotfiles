@@ -15,7 +15,7 @@
 vim.pack.add({
     {
         src = "https://github.com/gentoo/gentoo-syntax",
-        version = "v16"
+        version = "v17"
     },
     {
         src = "https://github.com/nvim-telescope/telescope.nvim",
@@ -27,7 +27,7 @@ vim.pack.add({
     },
     {
         src = "https://github.com/sphamba/smear-cursor.nvim",
-        version = "v0.6.0"
+        version = "v0.6.2"
     },
     {
         src = "https://github.com/NeogitOrg/neogit.git",
