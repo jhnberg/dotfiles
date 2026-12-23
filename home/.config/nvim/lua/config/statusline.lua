@@ -16,7 +16,7 @@
    \____\___/|_| \_|_|   |___\____|
 ]]--
 
-vim.opt.modelineexpr = true
+vim.opt.modelineexpr = false
 vim.opt.laststatus   = 3
 vim.opt.statusline   = '%{%v:lua._StatusLineMain()%}'
 --vim.opt.showcmdloc   = 'statusline'
