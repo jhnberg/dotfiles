@@ -136,7 +136,7 @@ hl.config {
         force_no_accel              = false,
         left_handed                 = false,
         scroll_button               = 0,
-        scroll_button_lock          = 0,
+        scroll_button_lock          = false,
         scroll_factor               = 1.0,
         natural_scroll              = false,
         follow_mouse                = 1,
@@ -205,7 +205,7 @@ hl.config {
         focus_fit_method         = 1,
         follow_focus             = true,
         follow_min_visible       = 0.75,
-        explicit_column_widths   = 0.5, 0.667, 1.0,
+        explicit_column_widths   = '0.5, 0.667, 1.0',
         direction                = 'right',
     },
     dwindle = {
