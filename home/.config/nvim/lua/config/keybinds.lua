@@ -25,7 +25,6 @@ vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", {
 })
 
 -- Override default keymaps but keep their intention to have them be familiar
-vim.keymap.set('n', 'z=', funcs.general.spell_suggestion)
 vim.keymap.set('n', 'grr', funcs.lsp_references)
 vim.keymap.set('n', 'grt', funcs.lsp_definitions)
 vim.keymap.set('n', 'gri', funcs.lsp_implementations)

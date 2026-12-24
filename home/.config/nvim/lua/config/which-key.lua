@@ -40,6 +40,9 @@ which_key.setup({
         separator  = '->',
         mappings   = false,
     },
+    plugins = {
+        spelling = { enabled = false },
+    },
 })
 
 -- This is just making searching for keybinds simpler as we get a rough idea

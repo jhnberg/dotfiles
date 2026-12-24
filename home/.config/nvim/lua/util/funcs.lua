@@ -115,18 +115,6 @@ local search = {
     live_grep       = telescope and telescope.live_grep,
 }
 
-M.general = {
-    spell_suggestion =  function ()
-        -- TODO the "z=" keybind also takes a count which selects the item from the
-        --      the list of spelling suggestions.
-        if telescope then
-            telescope.spell_suggest()
-        else
-            vim.cmd('normal! z=')
-        end
-    end
-}
-
 M.find = {
     files        = coalesce(files.find_in_cwd, error 'find files'),
     recent_files = coalesce(files.find_recent, error 'recent files'),
