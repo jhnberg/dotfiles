@@ -153,7 +153,7 @@ M.buffer = {
 M.lsp_references       = coalesce(telescope and telescope.lsp_references, vim.lsp.buf.references)
 M.lsp_definitions      = coalesce(telescope and telescope.lsp_definitions, vim.lsp.buf.type_definition)
 M.lsp_implementations  = coalesce(telescope and telescope.lsp_implementations, vim.lsp.buf.implementation)
-M.lsp_document_symbols = coalesce(telescope and telescope.lsp_document_symbols, vim.lsp.buf.document_symbols)
+M.lsp_document_symbols = coalesce(telescope and telescope.lsp_document_symbols, vim.lsp.buf.document_symbol)
 
 M.help = {
     autocommands = coalesce(telescope and telescope.autocommands, error 'autocommands'),
