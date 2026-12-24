@@ -59,7 +59,7 @@ end
 
 local function error(message)
     return function ()
-        vim.notify(message .. ' not available', vim.log.leves.ERROR)
+        vim.notify(message .. ' not available', vim.log.levels.ERROR)
     end
 end
 
