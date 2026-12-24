@@ -181,7 +181,7 @@ hl.config {
         close_special_on_empty           = false,
         exit_window_retains_fullscreen   = false,
         on_focus_under_fullscreen        = true,
-        initial_workspace_tracking       = 2,
+        initial_workspace_tracking       = 0,
         middle_click_paste               = true,
         render_unfocused_fps             = 12,
         disable_xdg_env_checks           = false,
